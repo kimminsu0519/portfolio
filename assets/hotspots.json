@@ -1,0 +1,133 @@
+[
+  {
+    "index": 0,
+    "img": "./assets/portfolio_p01.png",
+    "alt": "김민수 포트폴리오 1페이지",
+    "hotspots": []
+  },
+  {
+    "index": 1,
+    "img": "./assets/portfolio_p02.png",
+    "alt": "김민수 포트폴리오 2페이지",
+    "hotspots": [
+      {
+        "label": "GitHub 프로필 열기",
+        "uri": "https://github.com/kimminsu0519",
+        "left": 11.997,
+        "top": 26.952,
+        "width": 11.381,
+        "height": 2.482
+      },
+      {
+        "label": "이메일 보내기",
+        "uri": "mailto:ajferhcz153@gmail.com",
+        "left": 11.997,
+        "top": 24.486,
+        "width": 10.286,
+        "height": 2.482
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "img": "./assets/portfolio_p03.png",
+    "alt": "김민수 포트폴리오 3페이지",
+    "hotspots": []
+  },
+  {
+    "index": 3,
+    "img": "./assets/portfolio_p04.png",
+    "alt": "김민수 포트폴리오 4페이지",
+    "hotspots": []
+  },
+  {
+    "index": 4,
+    "img": "./assets/portfolio_p05.png",
+    "alt": "김민수 포트폴리오 5페이지",
+    "hotspots": []
+  },
+  {
+    "index": 5,
+    "img": "./assets/portfolio_p06.png",
+    "alt": "김민수 포트폴리오 6페이지",
+    "hotspots": []
+  },
+  {
+    "index": 6,
+    "img": "./assets/portfolio_p07.png",
+    "alt": "김민수 포트폴리오 7페이지",
+    "hotspots": [
+      {
+        "label": "LSM Bot GitHub 열기",
+        "uri": "https://github.com/kimminsu0519/LSM_Bot",
+        "left": 10.486,
+        "top": 30.667,
+        "width": 15.422,
+        "height": 2.482
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "img": "./assets/portfolio_p08.png",
+    "alt": "김민수 포트폴리오 8페이지",
+    "hotspots": []
+  },
+  {
+    "index": 8,
+    "img": "./assets/portfolio_p09.png",
+    "alt": "김민수 포트폴리오 9페이지",
+    "hotspots": []
+  },
+  {
+    "index": 9,
+    "img": "./assets/portfolio_p10.png",
+    "alt": "김민수 포트폴리오 10페이지",
+    "hotspots": []
+  },
+  {
+    "index": 10,
+    "img": "./assets/portfolio_p11.png",
+    "alt": "김민수 포트폴리오 11페이지",
+    "hotspots": [
+      {
+        "label": "LIBO GitHub 열기",
+        "uri": "https://github.com/kimminsu0519/ros-repo-1",
+        "left": 10.642,
+        "top": 31.037,
+        "width": 16.128,
+        "height": 2.482
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "img": "./assets/portfolio_p12.png",
+    "alt": "김민수 포트폴리오 12페이지",
+    "hotspots": []
+  },
+  {
+    "index": 12,
+    "img": "./assets/portfolio_p13.png",
+    "alt": "김민수 포트폴리오 13페이지",
+    "hotspots": []
+  },
+  {
+    "index": 13,
+    "img": "./assets/portfolio_p14.png",
+    "alt": "김민수 포트폴리오 14페이지",
+    "hotspots": []
+  },
+  {
+    "index": 14,
+    "img": "./assets/portfolio_p15.png",
+    "alt": "김민수 포트폴리오 15페이지",
+    "hotspots": []
+  },
+  {
+    "index": 15,
+    "img": "./assets/portfolio_p16.png",
+    "alt": "김민수 포트폴리오 16페이지",
+    "hotspots": []
+  }
+]
