@@ -61,8 +61,8 @@
         "label": "LSM Bot GitHub 열기",
         "uri": "https://github.com/kimminsu0519/LSM_Bot",
         "left": 10.486,
-        "top": 30.667,
-        "width": 15.422,
+        "top": 25.945,
+        "width": 15.421,
         "height": 2.482
       }
     ]
@@ -93,8 +93,8 @@
       {
         "label": "LIBO GitHub 열기",
         "uri": "https://github.com/kimminsu0519/ros-repo-1",
-        "left": 10.642,
-        "top": 31.037,
+        "left": 10.486,
+        "top": 26.408,
         "width": 16.128,
         "height": 2.482
       }
